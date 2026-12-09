@@ -25,7 +25,7 @@ const Checkout = () => {
       <div className="container" style={{ padding: '5rem 0', textAlign: 'center' }}>
         <h2 style={{ fontSize: '1.5rem', fontWeight: 700, marginBottom: '1rem' }}>No Items to Checkout</h2>
         <p style={{ color: 'var(--text-muted)', marginBottom: '1.5rem' }}>Your shopping cart is currently empty.</p>
-        <Link to="/products" className="btn btn-primary">Browse Catalog</Link>
+        <Link to="/dashboard" className="btn btn-primary">Browse Catalog</Link>
       </div>
     );
   }

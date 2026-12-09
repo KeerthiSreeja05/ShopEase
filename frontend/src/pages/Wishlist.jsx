@@ -131,7 +131,7 @@ const Wishlist = () => {
             <p style={{ color: '#756D62', fontSize: '0.92rem', marginBottom: '1.75rem', lineHeight: 1.5 }}>
               Tap the heart icon on any product in the store to save your favorite items here for easy access later.
             </p>
-            <Link to="/products" className="btn btn-primary btn-lg">
+            <Link to="/dashboard" className="btn btn-primary btn-lg">
               Explore Products
             </Link>
           </div>

@@ -183,7 +183,7 @@ const MyOrders = () => {
             <p style={{ color: '#756D62', marginBottom: '1.5rem', fontSize: '0.9rem', lineHeight: 1.5 }}>
               You haven't placed any orders yet. Once you complete checkout, your order will appear here with real-time status tracking.
             </p>
-            <Link to="/products" className="btn btn-primary">
+            <Link to="/dashboard" className="btn btn-primary">
               Explore Products
             </Link>
           </div>

@@ -2,10 +2,13 @@ import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Sparkles, ShieldCheck, Truck, Headphones, RotateCcw, Star } from 'lucide-react';
 import { productAPI } from '../services/api';
+import { useAuth } from '../context/AuthContext';
 import ProductCard from '../components/ProductCard';
 import CategoryCard from '../components/CategoryCard';
 
 const Home = () => {
+  const { isAuthenticated, isAdmin } = useAuth();
+  const catalogTarget = isAuthenticated && !isAdmin ? '/dashboard' : '/products';
   const [categories, setCategories] = useState([]);
   const [featuredProducts, setFeaturedProducts] = useState([]);
   const [popularProducts, setPopularProducts] = useState([]);
@@ -51,7 +54,7 @@ const Home = () => {
             </p>
 
             <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
-              <Link to="/products" className="btn btn-luxury-primary btn-lg">
+              <Link to={catalogTarget} className="btn btn-luxury-primary btn-lg">
                 <span>Start Shopping</span>
                 <ArrowRight size={18} />
               </Link>
@@ -121,7 +124,7 @@ const Home = () => {
               <span className="section-pretitle">Explore Collections</span>
               <h2 className="luxury-section-title">Shop by Category</h2>
             </div>
-            <Link to="/products" className="luxury-link-arrow">
+            <Link to={catalogTarget} className="luxury-link-arrow">
               <span>View All</span>
               <ArrowRight size={16} />
             </Link>
@@ -147,7 +150,7 @@ const Home = () => {
                   <h2 className="luxury-section-title">Featured Products</h2>
                 </div>
               </div>
-              <Link to="/products" className="luxury-link-arrow">
+              <Link to={catalogTarget} className="luxury-link-arrow">
                 <span>Browse Catalog</span>
                 <ArrowRight size={16} />
               </Link>
@@ -155,7 +158,7 @@ const Home = () => {
 
             <div className="products-grid-4col">
               {featuredProducts.map((product) => (
-                <ProductCard key={product.id} product={product} />
+                <ProductCard key={product.id} product={product} hideViewDetails={true} />
               ))}
             </div>
           </div>
@@ -175,12 +178,12 @@ const Home = () => {
 
           <div className="products-grid-4col">
             {popularProducts.map((product) => (
-              <ProductCard key={product.id} product={product} />
+              <ProductCard key={product.id} product={product} hideViewDetails={true} />
             ))}
           </div>
 
           <div style={{ textAlign: 'center', marginTop: '3rem' }}>
-            <Link to="/products" className="btn btn-luxury-primary btn-lg">
+            <Link to={catalogTarget} className="btn btn-luxury-primary btn-lg">
               Explore All Products
             </Link>
           </div>

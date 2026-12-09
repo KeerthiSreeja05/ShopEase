@@ -74,20 +74,9 @@ function App() {
         <Toast />
         <main className={isAuthSplitPage ? "main-content-login" : "main-content"}>
           <Routes>
-            {/* Public Storefront vs Customer Dashboard:
-                - Before login: public homepage with promotional hero section
-                - After customer login: dedicated customer shopping dashboard
-                - After admin login: redirect to admin control center */}
-            <Route 
-              path="/" 
-              element={
-                isAuthenticated ? (
-                  isAdmin ? <Navigate to="/admin" replace /> : <Navigate to="/dashboard" replace />
-                ) : (
-                  <Home />
-                )
-              } 
-            />
+            {/* Public Storefront Home Page:
+                Accessible freely at / for guests and logged-in users without redirecting */}
+            <Route path="/" element={<Home />} />
 
             {/* Dedicated Customer Shopping Dashboard */}
             <Route

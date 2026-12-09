@@ -109,7 +109,7 @@ SAMPLE_PRODUCTS = [
         "description": "100% cold-pressed organic hair oil with biotin and pure essential oils. Stimulates scalp health, reduces breakage, and enhances hair softness.",
         "price": 899.00,
         "category_slug": "beauty-personal-care",
-        "image_url": "https://images.unsplash.com/photo-1608248597359-009772a6bc80?w=800&auto=format&fit=crop&q=80",
+        "image_url": "https://images.unsplash.com/photo-1617897903246-719242758050?w=800&auto=format&fit=crop&q=80",
         "stock_quantity": 45,
         "is_featured": False
     },

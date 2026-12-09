@@ -8,7 +8,7 @@ import CartItem from '../components/CartItem';
 
 const Cart = () => {
   const { cartItems, totalAmount, totalItems, updateQuantity, removeFromCart, clearCart, loading } = useCart();
-  const { isAuthenticated } = useAuth();
+  const { isAuthenticated, isAdmin } = useAuth();
   const navigate = useNavigate();
 
   const handleBack = () => {
@@ -49,7 +49,7 @@ const Cart = () => {
           <p style={{ color: 'var(--text-muted)', fontSize: '0.92rem', marginBottom: '1.75rem' }}>
             Looks like you haven't added anything to your cart yet. Explore our curated catalog!
           </p>
-          <Link to="/products" className="btn btn-primary btn-lg">
+          <Link to={isAdmin ? '/products' : '/dashboard'} className="btn btn-primary btn-lg">
             Start Shopping Now
           </Link>
         </div>

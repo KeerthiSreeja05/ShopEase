@@ -68,7 +68,6 @@ const Footer = () => {
         {/* Bottom copyright row */}
         <div className="footer-bottom-row">
           <p>© {new Date().getFullYear()} ShopEase E-Commerce. All rights reserved.</p>
-          <p className="footer-motto">Warm Luxury • Champagne Gold Edition</p>
         </div>
       </div>
     </footer>

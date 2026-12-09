@@ -158,7 +158,7 @@ const Products = () => {
       ) : (
         <div className="products-grid-4col">
           {displayedProducts.map((product) => (
-            <ProductCard key={product.id} product={product} />
+            <ProductCard key={product.id} product={product} hideViewDetails={true} />
           ))}
         </div>
       )}

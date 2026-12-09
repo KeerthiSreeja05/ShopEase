@@ -58,8 +58,8 @@ const Navbar = () => {
     return null;
   }
 
-  // Determine brand home target: customer goes to /dashboard, admin goes to /admin, guest goes to /
-  const brandTarget = isCustomerLoggedIn ? '/dashboard' : isAdmin ? '/admin' : '/';
+  // Stay on Home Page (/) when already on Home Page; otherwise customer goes to /dashboard, admin goes to /admin, guest goes to /
+  const brandTarget = isHomePage ? '/' : isCustomerLoggedIn ? '/dashboard' : isAdmin ? '/admin' : '/';
 
   return (
     <header className="navbar">
