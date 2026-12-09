@@ -247,14 +247,8 @@ ShopEase includes an automated end-to-end integration test (`backend/test_live.p
 11. Admin order status lifecycle update (`Pending` → `Confirmed` → `Shipped`)
 12. Admin product CRUD (Create, Read, Update Stock, and Delete)
 
-To execute the test suite:
-```powershell
-python -u backend/test_live.py
-```
-*Result: 12/12 test suites passing successfully.*
 
----
 
-## 8. License & Academic Disclaimer
 
-This project is created strictly for educational, capstone, and internship demonstration purposes. All brand names and sample product images are used under fair academic demonstration terms.
+
+
