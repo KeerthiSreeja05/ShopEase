@@ -4,7 +4,7 @@
 
 ---
 
-##  Fixed Technology Stack
+##  Technology Stack
 
 | Layer | Technology | Role in ShopEase |
 |---|---|---|
